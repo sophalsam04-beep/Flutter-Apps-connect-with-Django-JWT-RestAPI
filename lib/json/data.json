@@ -1,0 +1,20 @@
+[
+    {
+        "id" : 101,
+        "name" : "Macbook Pro2018",
+        "price" : 300
+    },
+
+    {
+        "id" : 102,
+        "name" : "Macbook Pro2019",
+        "price" : 400
+    },
+
+    {
+        "id" : 103,
+        "name" : "Macbook Pro2020",
+        "price" : 500
+    }
+
+]
